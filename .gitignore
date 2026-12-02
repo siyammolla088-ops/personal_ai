@@ -1,0 +1,17 @@
+node_modules/
+build/
+dist/
+coverage/
+.DS_Store
+*.log
+
+# Secrets - NEVER commit
+.env*
+!.env.example
+
+# Local app data (chats, settings and any key typed into Settings live here)
+.data/
+
+# AI Studio scratch files
+.aistudio/
+.vercel/

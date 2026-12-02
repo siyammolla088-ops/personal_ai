@@ -1,0 +1,6 @@
+{
+  "name": "Personal AI — Prompt Box & Agentic Studio",
+  "description": "Industrial multi-provider AI workspace with Gemini, custom self-hosted endpoints, tool calling, code verification sandbox, artifacts canvas, and Supabase-ready modular architecture.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
